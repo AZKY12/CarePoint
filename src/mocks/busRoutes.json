@@ -1,0 +1,24 @@
+[
+  {
+    "id": "bus-001",
+    "route": "Colombo - Kandy",
+    "busNumber": "1-138",
+    "departure": "06:30",
+    "arrival": "09:30",
+    "price": 250,
+    "operator": "SLTB",
+    "availableSeats": 28,
+    "totalSeats": 45
+  },
+  {
+    "id": "bus-002",
+    "route": "Colombo - Kandy", 
+    "busNumber": "1-145",
+    "departure": "09:00",
+    "arrival": "12:00",
+    "price": 250,
+    "operator": "SLTB",
+    "availableSeats": 15,
+    "totalSeats": 45
+  }
+]

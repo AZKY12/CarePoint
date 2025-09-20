@@ -1,0 +1,190 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CarePoint Senior-Friendly Sri Lanka Super App Design System
+All colors MUST be HSL. Large, accessible, high-contrast design.
+*/
+
+@layer base {
+  :root {
+    /* Base colors for accessibility */
+    --background: 0 0% 97%; /* F7F7F7 soft background */
+    --foreground: 0 0% 7%; /* #111111 dark text */
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 7%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 7%;
+
+    /* Sri Lankan inspired primary colors */
+    --primary: 140 69% 30%; /* #1E7A1E Sri Lankan green */
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 140 69% 25%;
+
+    /* Emergency ambulance red */
+    --emergency: 0 74% 51%; /* #D32F2F */
+    --emergency-foreground: 0 0% 100%;
+    --emergency-hover: 0 74% 45%;
+
+    /* Trust/official blue */
+    --accent: 217 100% 35%; /* #0D47A1 */
+    --accent-foreground: 0 0% 100%;
+    --accent-hover: 217 100% 30%;
+
+    /* Secondary and utility colors */
+    --secondary: 0 0% 95%;
+    --secondary-foreground: 0 0% 20%;
+
+    --muted: 0 0% 93%;
+    --muted-foreground: 0 0% 45%;
+
+    --destructive: 0 74% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 87%;
+    --input: 0 0% 100%;
+    --ring: 140 69% 30%;
+
+    --radius: 0.75rem; /* Larger radius for senior-friendly design */
+
+    /* Success and warning states */
+    --success: 140 69% 30%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 35 100% 50%;
+    --warning-foreground: 0 0% 7%;
+
+    /* High contrast mode support */
+    --text-large: 1.125rem; /* 18px base */
+    --text-xl: 1.75rem; /* 28px headings */
+    --button-height: 3.5rem; /* 56px minimum touch target */
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground text-lg leading-relaxed;
+    font-family: 'Noto Sans Sinhala', 'Noto Sans Tamil', 'Inter', system-ui, sans-serif;
+  }
+
+  /* Senior-friendly base typography */
+  h1, h2, h3 {
+    @apply text-xl font-semibold leading-tight;
+  }
+
+  /* Accessibility utilities */
+  .text-accessible {
+    @apply text-lg leading-relaxed;
+  }
+
+  .button-large {
+    min-height: var(--button-height);
+    @apply text-lg px-6 py-4 font-medium;
+  }
+
+  /* High contrast focus states */
+  .focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary;
+  }
+
+  /* Safe area utilities for mobile */
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+@layer components {
+  /* Service tile component styles */
+  .service-tile {
+    @apply bg-card border border-border rounded-lg p-3 shadow-sm hover:shadow-md transition-all duration-200;
+    @apply focus:outline-2 focus:outline-primary focus:outline-offset-2;
+    min-height: 4rem;
+  }
+
+  /* Emergency button special styling */
+  .emergency-button {
+    @apply bg-emergency hover:bg-emergency/90 text-emergency-foreground;
+    @apply border-2 border-emergency-foreground/20;
+    @apply shadow-lg hover:shadow-xl transition-all duration-200;
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  /* Payment and action buttons */
+  .action-button {
+    @apply bg-accent hover:bg-accent/90 text-accent-foreground button-large;
+    @apply rounded-lg border border-accent/20 shadow-sm hover:shadow-md;
+    @apply transition-all duration-200 focus-visible;
+  }
+
+  /* OTP input styling */
+  .otp-input {
+    @apply w-12 h-12 text-center text-xl font-bold border-2 border-border rounded-lg;
+    @apply focus:border-primary focus:ring-2 focus:ring-primary/20;
+    @apply bg-input text-foreground;
+  }
+
+  /* Loading states */
+  .loading-spinner {
+    @apply animate-spin rounded-full h-6 w-6 border-b-2 border-primary;
+  }
+}

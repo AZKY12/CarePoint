@@ -1,0 +1,13 @@
+[
+  {
+    "id": "nwsdb-001",
+    "name": "Home - Silva",
+    "accountNumber": "WB-7195283615",
+    "dueAmount": 890.00,
+    "dueDate": "2025-08-18",
+    "lastPayment": "2025-07-15",
+    "usage": 12,
+    "fixedCharge": 200.00,
+    "waterCharge": 690.00
+  }
+]

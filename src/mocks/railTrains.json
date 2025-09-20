@@ -1,0 +1,24 @@
+[
+  {
+    "id": "train-001",
+    "name": "Udarata Menike",
+    "from": "Colombo Fort",
+    "to": "Kandy",
+    "departure": "05:55",
+    "arrival": "09:00",
+    "price": 300,
+    "class": "2nd Class",
+    "availableSeats": 45
+  },
+  {
+    "id": "train-002",
+    "name": "Podi Menike",
+    "from": "Colombo Fort", 
+    "to": "Kandy",
+    "departure": "08:30",
+    "arrival": "12:00",
+    "price": 300,
+    "class": "2nd Class",
+    "availableSeats": 32
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ceb-001",
+    "name": "Home - Silva",
+    "accountNumber": "7195283615",
+    "dueAmount": 1170.00,
+    "dueDate": "2025-08-15",
+    "lastPayment": "2025-07-18",
+    "usage": 95,
+    "fixedCharge": 300.00,
+    "energyCharge": 870.00
+  },
+  {
+    "id": "ceb-002", 
+    "name": "Shop - Silva",
+    "accountNumber": "7195283616",
+    "dueAmount": 2450.00,
+    "dueDate": "2025-08-20",
+    "lastPayment": "2025-07-20",
+    "usage": 180,
+    "fixedCharge": 450.00,
+    "energyCharge": 2000.00
+  }
+]
